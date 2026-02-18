@@ -1,0 +1,299 @@
+[8:23 p.m., 17/2/2026] Eric: <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>para mi princesita</title>
+
+<!-- FUENTES -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  /* Fondo rosa claro (ajusta a tu gusto) */
+  --bg1:#ffd1e6; /* arriba */
+  --bg2:#ff7fb1; /* centro */
+  --bg3:#ff4f8b; /* abajo */
+  --ink:#6b1f43;
+}
+
+body{
+  margin:0;
+  height:100vh;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at top, var(--bg1), var(--bg2) 55%, var(--bg3));
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Playfair Display',serif;
+}
+
+/* TEXTO DE FONDO */
+.background-text{
+  position:absolute;
+  top:0%;
+  width:100%;
+  text-align:center…
+[8:34 p.m., 17/2/2026] Eric: https://gonzapepe085-del.github.io/mi-princesita-mugrosita/
+[8:40 p.m., 17/2/2026] Eric: <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi princesita 💌</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg1:#ffd1e6;
+  --bg2:#ff7fb1;
+  --bg3:#ff4f8b;
+}
+
+body{
+  margin:0;
+  height:100vh;
+  overflow:hidden;
+  background:radial-gradient(circle at top, var(--bg1), var(--bg2) 55%, var(--bg3));
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Playfair Display',serif;
+}
+
+/* TEXTO FONDO */
+.background-text{
+  position:absolute;
+  top:5%;
+  width:100%;
+  text-align:center;
+  font-size:15vw;
+  font-family:'Great Vibes',cursive;
+  color:rgba(255,255,255,0.18);
+  pointer-events:none;
+}
+
+/* SOBRE RESPONSIVE */
+.envelope{
+  position:relative;
+  width:92vw;
+  max-width:650px;
+  height:90vh;
+  max-height:720px;
+  background:#fff5e6;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,.25);
+  cursor:pointer;
+  overflow:hidden;
+}
+
+/* BROCHE */
+.heart-lock{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  background:radial-gradient(circle,#ff6f91,#ff2f6d);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:35px;
+  z-index:15;
+  animation:glow 3s ease-in-out infinite;
+  transition:.6s;
+}
+
+@keyframes glow{
+  0%{box-shadow:0 0 10px rgba(255,80,120,.5)}
+  50%{box-shadow:0 0 25px rgba(255,140,180,.8)}
+  100%{box-shadow:0 0 10px rgba(255,80,120,.5)}
+}
+
+.envelope.open .heart-lock{
+  transform:translate(-50%,-50%) scale(0);
+  opacity:0;
+}
+
+/* TAPAS */
+.flap-top{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:#f6d6c9;
+  clip-path:polygon(0 0,50% 55%,100% 0);
+  transform-origin:top;
+  transition:1s;
+  z-index:3;
+}
+.flap-bottom{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:100%;
+  background:#f2cfc2;
+  clip-path:polygon(0 100%,50% 45%,100% 100%);
+  transform-origin:bottom;
+  transition:1s;
+  z-index:1;
+}
+
+.envelope.open .flap-top{transform:rotateX(180deg)}
+.envelope.open .flap-bottom{transform:rotateX(-180deg)}
+
+/* CARTA */
+.letter{
+  position:absolute;
+  top:15px;
+  left:15px;
+  right:15px;
+  bottom:15px;
+  background:linear-gradient(to bottom,#ffe6ef,#ffd7e5);
+  border-radius:20px;
+  padding:20px;
+  text-align:center;
+  transform:translateY(100%);
+  transition:1s 1s;
+  overflow-y:auto;
+  box-sizing:border-box;
+}
+
+.envelope.open .letter{
+  transform:translateY(0);
+}
+
+/* TEXTO */
+.letter h1{
+  font-family:'Great Vibes',cursive;
+  font-size:8vw;
+  max-font-size:2.3em;
+  color:#a63a6a;
+}
+
+.letter p{
+  font-size:4vw;
+  line-height:1.6;
+}
+
+.signature{
+  font-family:'Great Vibes',cursive;
+  font-size:6vw;
+  margin-top:20px;
+}
+
+/* BOTONES */
+button{
+  margin:10px 5px;
+  padding:10px 20px;
+  border-radius:25px;
+  border:none;
+  font-size:4vw;
+  cursor:pointer;
+}
+
+.yes{
+  background:linear-gradient(to right,#ff4f8b,#ff78a5);
+  color:white;
+}
+
+.no{
+  background:white;
+  color:#a02a5e;
+  border:2px solid #f2a6c3;
+}
+
+/* ESTRELLAS */
+.star{
+  position:absolute;
+  width:2px;
+  height:2px;
+  background:white;
+  opacity:.7;
+}
+
+/* CORAZONES */
+.heart{
+  position:absolute;
+  font-size:18px;
+  animation:float linear infinite;
+}
+
+@keyframes float{
+  from{transform:translateY(110vh)}
+  to{transform:translateY(-10vh)}
+}
+
+/* AJUSTE PARA PANTALLAS GRANDES */
+@media(min-width:768px){
+  .letter p{font-size:16px;}
+  button{font-size:16px;}
+  .letter h1{font-size:2.3em;}
+  .signature{font-size:1.4em;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="background-text">mi princesitaaa</div>
+
+<div class="envelope" onclick="openEnvelope()">
+  <div class="heart-lock">❤️</div>
+  <div class="flap-top"></div>
+  <div class="flap-bottom"></div>
+
+  <div class="letter">
+    <h1>Mi princesita yoli</h1>
+
+    <p>
+A veces siento que no encuentro las palabras exactas para decirte todo lo que significas para mí, pero hoy quiero intentarlo.
+
+Si algún día sientes un vacío, quiero que recuerdes algo: no estás sola. Mi amor por ti no se apaga en tus momentos difíciles.
+
+No me asusta que necesites espacio. Porque quererte no es exigirte, es elegirte… incluso en tus días grises.
+
+No quiero cambiarte. Quiero caminar contigo mientras sigues creciendo.
+
+Aquí estoy. No para presionarte. Sino para amarte bonito.
+    </p>
+
+    <p class="signature">— Con amor, tu ferrero rocher 💕</p>
+
+    <button class="yes" onclick="event.stopPropagation(); alert('💖 Te amo muchísimo 💖')">
+      Sí tamooo 💞
+    </button>
+
+    <button class="no" onclick="event.stopPropagation(); window.location.href='https://youtu.be/0YoNbeGEIRM'">
+      No tamo
+    </button>
+  </div>
+</div>
+
+<script>
+function openEnvelope(){
+  document.querySelector('.envelope').classList.add('open');
+}
+
+for(let i=0;i<70;i++){
+  let s=document.createElement("div");
+  s.className="star";
+  s.style.left=Math.random()*100+"vw";
+  s.style.top=Math.random()*100+"vh";
+  document.body.appendChild(s);
+}
+
+for(let i=0;i<20;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=5+Math.random()*6+"s";
+  document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
